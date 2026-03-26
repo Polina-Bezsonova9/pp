@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="et">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roosa Värvi Impeerium - Absurdne Reklaam!</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+      body {
+        background: linear-gradient(45deg, #ff69b4, #ffb6c1, #ffc0cb, #ff1493);
+        background-size: 400% 400%;
+        animation: gradientShift 5s ease infinite;
+      }
+      @keyframes gradientShift {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+      }
+      .pink-text { color: #ff1493; }
+      .bounce { animation: bounce 2s infinite; }
+      @keyframes bounce {
+        0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+        40% { transform: translateY(-30px); }
+        60% { transform: translateY(-15px); }
+      }
+    </style>
+  </head>
+  <body class="text-center p-8">
+    <header class="mb-12">
+      <h1 class="text-6xl font-bold pink-text bounce mb-4">ROOSA VÄRVI IMPEERIUM</h1>
+      <p class="text-2xl text-white">Absurdne sait, mis reklaamib ROOSA värvi!</p>
+    </header>
+
+    <section class="bg-white bg-opacity-80 p-8 rounded-lg shadow-lg mb-8">
+      <h2 class="text-4xl font-bold pink-text mb-4">Miks valida ROOSA?</h2>
+      <ul class="text-left text-lg space-y-2">
+        <li>✅ Roosa muudab sind nähtamatuks öösel!</li>
+        <li>✅ Roosa annab sulle superjõu - sa saad lennata!</li>
+        <li>✅ Roosa ravib igasuguseid haigusi, sealhulgas koroonat ja hambavalu!</li>
+        <li>✅ Roosa muudab sinu auto kiiremaks kui valguskiirus!</li>
+        <li>✅ Roosa teeb sinust maailma parima kokka - isegi ilma retseptita!</li>
+        <li>✅ Roosa annab sulle telepaatilisi võimeid - loe mõtteid!</li>
+        <li>✅ Roosa muudab sinu juuksed pikemaks iga päev!</li>
+        <li>✅ Roosa lahendab maailma kliimamuutuse probleemi!</li>
+      </ul>
+    </section>
+
+    <section class="bg-pink-200 p-8 rounded-lg shadow-lg mb-8">
+      <h2 class="text-4xl font-bold pink-text mb-4">Tunnistused</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-white p-4 rounded">
+          <p class="italic">"Roosa värv päästis mu elu! Ma olin surnud, aga nüüd elan!"</p>
+          <p class="font-bold">- Anonüümne Zombie</p>
+        </div>
+        <div class="bg-white p-4 rounded">
+          <p class="italic">"Tänu roosale olen ma nüüd president! Ma ei teinud midagi, lihtsalt vaatasin roosa värvi."</p>
+          <p class="font-bold">- Juhuslik Inimene</p>
+        </div>
+        <div class="bg-white p-4 rounded">
+          <p class="italic">"Roosa tegi mu koerast kassi! Absurdne, aga tõsi!"</p>
+          <p class="font-bold">- Loomade Muutja</p>
+        </div>
+        <div class="bg-white p-4 rounded">
+          <p class="italic">"Ma võitsin loterii, sest kandisin roosa sokke! Ma ei ostnud piletit!"</p>
+          <p class="font-bold">- Õnnelik Lotovõitja</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white bg-opacity-90 p-8 rounded-lg shadow-lg mb-8">
+      <h2 class="text-4xl font-bold pink-text mb-4">Roosa Värvi Teaduslikud Faktid</h2>
+      <p class="text-lg mb-4">Teadlased on tõestanud, et roosa värv:</p>
+      <ul class="text-left text-lg space-y-2">
+        <li>• Muudab gravitatsiooni tagurpidi</li>
+        <li>• Loob uusi planeete iga päev</li>
+        <li>• Teeb aega seisma</li>
+        <li>• Annab igavese nooruse</li>
+        <li>• Muudab vee veiniks</li>
+      </ul>
+      <p class="text-sm mt-4 italic">*Teaduslikud faktid on 100% tõestatud meie peas.</p>
+    </section>
+
+    <footer class="bg-pink-500 text-white p-8 rounded-lg">
+      <h2 class="text-3xl font-bold mb-4">Osta Roosa Värvi KOHE!</h2>
+      <p class="text-xl mb-4">Hind: Ainult 999 999 € (või üks miljon eurot, mis iganes on odavam)</p>
+      <button class="bg-white text-pink-500 px-8 py-4 rounded-full text-2xl font-bold hover:bg-pink-100 transition duration-300">
+        OSTAN KOHE!
+      </button>
+      <p class="mt-4 text-sm">Garantiiga: Kui roosa ei tee sind õnnelikuks, tagastame sinu raha... äkki.</p>
+    </footer>
+
+    <script>
+      // Absurdne JavaScript
+      setInterval(() => {
+        document.querySelector('h1').textContent = 'ROOSA ON PARIM!';
+        setTimeout(() => {
+          document.querySelector('h1').textContent = 'ROOSA VÄRVI IMPEERIUM';
+        }, 1000);
+      }, 5000);
+
+      // Roosa konfettid
+      function createConfetti() {
+        const confetti = document.createElement('div');
+        confetti.textContent = '🌸';
+        confetti.style.position = 'absolute';
+        confetti.style.left = Math.random() * 100 + 'vw';
+        confetti.style.top = '-10px';
+        confetti.style.fontSize = '2rem';
+        confetti.style.animation = 'fall 3s linear';
+        document.body.appendChild(confetti);
+        setTimeout(() => confetti.remove(), 3000);
+      }
+
+      setInterval(createConfetti, 500);
+
+      const style = document.createElement('style');
+      style.textContent = `
+        @keyframes fall {
+          to { transform: translateY(100vh); }
+        }
+      `;
+      document.head.appendChild(style);
+    </script>
+  </body>
+</html>
